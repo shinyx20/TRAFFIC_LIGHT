@@ -17,12 +17,12 @@ Met à jour visuellement le feu actif via la méthode update_light().
 Fait le lien entre modèle et vue en gérant les actions utilisateur.
 Orchestre la mise à jour et le passage automatique entre les états.
 
-3.utilisation dInterruption TIMER 
+3.utilisation dInterruption TIMER :
 Le projet utilise threading.Timer pour simuler le comportement d'une interruption matérielle.
 Cette approche permet d'exécuter la fonction update_traffic_light() de manière périodique sans bloquer l'interface graphique. 
 Chaque timer déclenche automatiquement la transition vers le prochain état après la durée configurée (convertie de millisecondes en secondes).
 
-4. Fonctionnalités Principales
+4. Fonctionnalités Principales:
 
 --- Cycle automatique : changement des feux selon la séquence rouge → vert → orange.
 
